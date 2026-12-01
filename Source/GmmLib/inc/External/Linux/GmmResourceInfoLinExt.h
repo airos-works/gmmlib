@@ -21,7 +21,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 ============================================================================*/
 #pragma once
 
-#ifdef __linux__
+#if (defined(__linux__) || defined(__HAIKU__)) || defined(__HAIKU__)
 
 #ifdef __cplusplus
 extern "C" {

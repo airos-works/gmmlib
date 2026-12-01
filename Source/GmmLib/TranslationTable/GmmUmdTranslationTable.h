@@ -27,7 +27,7 @@ Description: This file contains the class definitions for GmmPageTablePool
 #pragma once
 #include "External/Common/GmmPageTableMgr.h"
 
-#ifdef __linux__
+#if (defined(__linux__) || defined(__HAIKU__)) || defined(__HAIKU__)
 #include <pthread.h>
 #include <string.h>
 
@@ -448,7 +448,7 @@ namespace GmmLib
     public:
 #ifdef _WIN32
         CRITICAL_SECTION    TTLock;                  //synchronized access of PageTable obj
-#elif defined __linux__
+#elif (defined(__linux__) || defined(__HAIKU__))
         pthread_mutex_t TTLock;
 #endif
 

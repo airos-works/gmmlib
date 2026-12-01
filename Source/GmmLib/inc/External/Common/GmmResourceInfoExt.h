@@ -191,7 +191,7 @@ typedef struct GmmLibContext GMM_LIB_CONTEXT;
 // Place holder for GMM_RESOURCE_FLAG definition.
 //---------------------------------------------------------------------------
 #include "GmmResourceFlags.h"
-#if defined __linux__
+#if (defined(__linux__) || defined(__HAIKU__))
     #include "External/Linux/GmmResourceInfoLinExt.h"
 #endif
 

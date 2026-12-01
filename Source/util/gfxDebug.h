@@ -124,7 +124,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 #else
 
-#ifndef __linux__
+#if !(defined(__linux__) || defined(__HAIKU__)) && !defined(__HAIKU__)
     #include "igdKrnlEtwMacros.h"
 #endif
 
